@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Галерея работ — Портфолио художницы</title>
+  <meta name="description" content="Галерея: портреты собак, кошек, дикой природы и мини‑портреты в пастели и карандаше." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml;utf8,<?xml version='1.0' encoding='UTF-8'?>
+    <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'>
+      <defs><linearGradient id='g' x1='0' x2='1' y1='0' y2='1'><stop offset='0' stop-color='%23a47148'/><stop offset='1' stop-color='%23e8d8c3'/></linearGradient></defs>
+      <circle cx='32' cy='32' r='28' fill='url(%23g)' stroke='%23ffffff' stroke-width='2'/>
+      <path d='M18 40 Q32 20 46 40' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round'/>
+    </svg>">
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+
+<body>
+  <header>
+    <div class="wrap nav">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true"></div>
+        <h1>Имя Фамилии · Fine Art</h1>
+      </div>
+      <nav class="menu" aria-label="Основное меню">
+        <a href="index.html">Главная</a>
+        <a href="gallery.html">Галерея</a>
+        <a href="commissions.html">Комиссии</a>
+        <a href="about.html">О художнице</a>
+        <a href="contact.html" class="cta">Заказать портрет</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <div class="wrap">
+        <div class="wrap section-head">
+          <h2 data-reveal>Галерея</h2>
+          <p class="muted" data-reveal>Наведите на работу — появится название. Кликните — откроется в полноэкранном просмотре.</p>
+        </div>
+        <div class="filters" style="margin-bottom:14px">
+          <button class="btn active" data-filter="all">Все</button>
+          <button class="btn" data-filter="dogs">Собаки</button>
+          <button class="btn" data-filter="cats">Кошки</button>
+          <button class="btn" data-filter="wild">Дикая природа</button>
+          <button class="btn" data-filter="mini">Мини‑портреты</button>
+        </div>
+
+        <div class="grid" id="gallery">
+          <!-- Repeatable tiles -->
+          <figure class="tile" data-cat="dogs" data-reveal>
+            <img src="https://images.unsplash.com/photo-1537151625747-768eb6cf92b6?q=80&w=1600&auto=format&fit=crop" alt="Собака пастелью">
+            <figcaption class="cap"><span>«Рой» · пастель</span><span>30×40 см</span></figcaption>
+          </figure>
+          <figure class="tile" data-cat="cats mini" data-reveal>
+            <img src="https://images.unsplash.com/photo-1543852786-1cf6624b9987?q=80&w=1600&auto=format&fit=crop" alt="Кошка карандашом">
+            <figcaption class="cap"><span>«Луна» · карандаш</span><span>15×15 см</span></figcaption>
+          </figure>
+          <figure class="tile" data-cat="wild" data-reveal>
+            <img src="https://images.unsplash.com/photo-1518791841217-8f162f1e1131?q=80&w=1600&auto=format&fit=crop" alt="Птица пастелью">
+            <figcaption class="cap"><span>Сойка · пастель</span><span>20×30 см</span></figcaption>
+          </figure>
+          <figure class="tile" data-cat="dogs mini" data-reveal>
+            <img src="https://images.unsplash.com/photo-1537151625747-768eb6cf92b6?q=80&w=1200&auto=format&fit=crop" alt="Мини‑портрет собаки">
+            <figcaption class="cap"><span>Мини‑портрет</span><span>10×10 см</span></figcaption>
+          </figure>
+          <figure class="tile" data-cat="cats" data-reveal>
+            <img src="https://images.unsplash.com/photo-1495360010541-f48722b34f7d?q=80&w=1200&auto=format&fit=crop" alt="Портрет кошки пастелью">
+            <figcaption class="cap"><span>Кот Арчи · пастель</span><span>30×40 см</span></figcaption>
+          </figure>
+          <figure class="tile" data-cat="wild" data-reveal>
+            <img src="https://images.unsplash.com/photo-1570284613060-766c33850e00?q=80&w=1200&auto=format&fit=crop" alt="Лиса карандашом">
+            <figcaption class="cap"><span>Лиса · карандаш</span><span>24×32 см</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Просмотр изображения">
+    <button class="close" aria-label="Закрыть" id="closeLightbox">✕</button>
+    <img src="" alt="Просмотр работы" id="lightboxImg" />
+  </div>
+
+  <footer>
+    <div class="wrap">
+      <p>© 2025 Имя Фамилии · Fine Art · <a href="#" aria-label="Instagram">Instagram</a> · <a href="#" aria-label="Email">Email</a></p>
+    </div>
+  </footer>
+  <script src="assets/app.js"></script>
+</body>
+</html>

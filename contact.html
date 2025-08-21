@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Контакты — Связаться и заказать портрет</title>
+  <meta name="description" content="Свяжитесь для заказа портрета питомца, вопросов по принтам и доставке." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml;utf8,<?xml version='1.0' encoding='UTF-8'?>
+    <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'>
+      <defs><linearGradient id='g' x1='0' x2='1' y1='0' y2='1'><stop offset='0' stop-color='%23a47148'/><stop offset='1' stop-color='%23e8d8c3'/></linearGradient></defs>
+      <circle cx='32' cy='32' r='28' fill='url(%23g)' stroke='%23ffffff' stroke-width='2'/>
+      <path d='M18 40 Q32 20 46 40' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round'/>
+    </svg>">
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+
+<body>
+  <header>
+    <div class="wrap nav">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true"></div>
+        <h1>Имя Фамилии · Fine Art</h1>
+      </div>
+      <nav class="menu" aria-label="Основное меню">
+        <a href="index.html">Главная</a>
+        <a href="gallery.html">Галерея</a>
+        <a href="commissions.html">Комиссии</a>
+        <a href="about.html">О художнице</a>
+        <a href="contact.html" class="cta">Заказать портрет</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <div class="wrap">
+        <h2 data-reveal>Связаться</h2>
+        <p class="muted" data-reveal>Для заказа укажите категорию, желаемый размер и сроки. Ответ в течение 1–2 дней.</p>
+        <div class="card" style="padding:22px; margin-top:14px" data-reveal>
+          <!-- Demo form: replace action with Formspree/Netlify when deploying -->
+          <form action="#" method="post">
+            <div class="grid" style="grid-template-columns: 1fr 1fr; gap:12px">
+              <div>
+                <label>Ваше имя<br><input name="name" required placeholder="Имя" style="width:100%; padding:12px; border-radius:12px; border:1px solid rgba(0,0,0,.15)"></label>
+              </div>
+              <div>
+                <label>Email<br><input type="email" name="email" required placeholder="you@email.com" style="width:100%; padding:12px; border-radius:12px; border:1px solid rgba(0,0,0,.15)"></label>
+              </div>
+            </div>
+            <div style="margin-top:12px">
+              <label>Категория<br>
+                <select name="category" style="width:100%; padding:12px; border-radius:12px; border:1px solid rgba(0,0,0,.15)">
+                  <option>Портрет питомца</option>
+                  <option>Мини‑портрет</option>
+                  <option>Принты/открытки</option>
+                  <option>Другое</option>
+                </select>
+              </label>
+            </div>
+            <div style="margin-top:12px">
+              <label>Сообщение<br>
+                <textarea name="message" placeholder="Опишите заказ: размер, техника, сроки, адрес доставки" style="width:100%; min-height:140px; padding:12px; border-radius:12px; border:1px solid rgba(0,0,0,.15)"></textarea>
+              </label>
+            </div>
+            <button class="cta" type="submit" style="border:none; cursor:pointer; margin-top:10px">Отправить</button>
+          </form>
+        </div>
+        <p class="muted" style="margin-top:10px">Email: name@example.com · Instagram: @yourhandle</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>© 2025 Имя Фамилии · Fine Art · <a href="#" aria-label="Instagram">Instagram</a> · <a href="#" aria-label="Email">Email</a></p>
+    </div>
+  </footer>
+  <script src="assets/app.js"></script>
+</body>
+</html>
